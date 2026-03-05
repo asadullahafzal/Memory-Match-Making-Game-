@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Match Mania</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <div class="game-container">
+        <div id="gameHeader">
+            <h1>Memory Match Mania</h1>
+            <div class="stats-panel">
+                <p>Moves: <span id="moves" class="stat-value">0</span></p>
+                <p>Time: <span id="timer" class="stat-value">0</span>s</p>
+            </div>
+            <button id="restartBtn">Play Again?</button>
+        </div>
+
+        <div id="gameBoard"></div>
+
+        <div id="winMessage" style="display: none;">
+            <h2>🎉 Fantastic Job! 🎉</h2>
+            <p>You matched them all! Take a bow.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
